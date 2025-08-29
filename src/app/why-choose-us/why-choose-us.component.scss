@@ -1,0 +1,92 @@
+.why-choose-container {
+    background-color: #f9f9f9;
+    padding: 80px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.why-choose-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.image-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    background-image: url(../../assets/img/Vector.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.image-side img {
+    width: 100%;
+    max-width: 500px;
+}
+
+.content-side {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px 40px;
+}
+
+.section-tag {
+    background-color: #e9f1ff;
+    color: #2d74da;
+    font-weight: 600;
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.content-side h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.icon {
+    background-color: #e9f1ff;
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img {
+    width: 20px;
+    height: 20px;
+}
+
+.text h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.text p {
+    font-size: 14px;
+    color: #666;
+}

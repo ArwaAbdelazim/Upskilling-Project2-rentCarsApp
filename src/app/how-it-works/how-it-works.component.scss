@@ -1,0 +1,97 @@
+.how-it-works-container {
+    text-align: center;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: #e9f1ff;
+    color: #2d74da;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.step {
+    max-width: 220px;
+}
+
+.step .icon {
+    width: 64px;
+    height: 64px;
+    background-color: #e9f1ff;
+    border-radius: 12px;
+    margin: 0 auto 16px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.step .icon img {
+    width: 28px;
+    height: 28px;
+}
+
+.step h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.step p {
+    font-size: 14px;
+    color: #666;
+}
+
+.brand-slider {
+    overflow: hidden;
+    white-space: nowrap;
+    margin-top: 40px;
+}
+
+.brand-track {
+    display: flex;
+    animation: scroll 20s linear infinite;
+    gap: 250px;
+    align-items: center;
+}
+
+.brand-track img {
+    height: 50px;
+    width: 110px;
+    object-fit: contain;
+    opacity: 0.8;
+}
+
+.brand-track img:hover {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-80%);
+    }
+}

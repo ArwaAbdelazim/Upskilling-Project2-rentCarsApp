@@ -1,0 +1,31 @@
+<div class="popular-cars-container">
+    <div class="search-bar">
+        <input type="text" placeholder="Search By Name" />
+        <button class="search-btn">Search</button>
+    </div>
+    <div class="section-header">
+        <span class="tag">Popular Rental Deals</span>
+        <h2>Most popular cars rental deals</h2>
+    </div>
+    <div class="car-cards">
+        <div class="car-card" *ngFor="let car of cars">
+            <img [src]="car.image" [alt]="car.car" />
+            <h3>{{ car.car }}</h3>
+            <div class="features">
+                <span><i class="fas fa-user"></i> {{ car.car_color }} </span>
+                <span><i class="fas fa-cog"></i> {{ car.car_model }}</span>
+                <span><i class="fas fa-snowflake"></i> {{car.car_vin}}</span>
+                <span><i class="fas fa-door-open"></i> {{ car.car_model_year }}</span>
+            </div>
+            <div class="price-row">
+                <p class="price-label">Price</p>
+                <p class="price">{{ car.price }} <span>/day</span></p>
+            </div>
+            <button class="rent-btn" [routerLink]="'/CarDetails/' + car.id">Rent Now <i
+                    class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+    <div class="show-all">
+        <button class="outline-btn" routerLink="/AllCars">Show all vehicles →</button>
+    </div>
+</div>

@@ -1,0 +1,32 @@
+<div class="testimonials-section">
+    <div class="overlay"></div>
+
+    <div class="section-header">
+        <div class="tag">TESTIMONIALS</div>
+        <h2>What people say about us?</h2>
+    </div>
+
+    <div class="carousel-wrapper">
+        <div class="carousel-track" [style.--slide-count]="testimonials.length">
+            <div class="testimonial-card" *ngFor="let t of testimonials">
+                <img [src]="t.image" alt="User photo" class="user-img" />
+                <div class="content">
+                    <div class="rating">
+                        <span class="score">{{ t.rating }}</span>
+                        <span class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </span>
+                        <span class="label">stars</span>
+                    </div>
+                    <p class="quote">"{{ t.quote }}"</p>
+                    <h4>{{ t.name }}</h4>
+                    <p class="location">{{ t.location }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
